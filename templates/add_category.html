@@ -1,0 +1,10 @@
+{% extends 'base.html' %}
+
+{% block content %}
+    <h1>{% block title %} Add a New Category {% endblock %}</h1>
+    <form method="post">
+        <label for="category">Category Name</label>
+        <input type="text" name="category" placeholder="Category name" value="{{ request.form['category'] }}"></input>
+        <button type="submit">Submit</button>
+    </form>
+{% endblock %}
